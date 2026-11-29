@@ -208,6 +208,7 @@ function evaluateStatic(chess: Chess) {
                     safeMobility *
                     SAFE_MOBILITY_WEIGHTS[square.type as keyof typeof SAFE_MOBILITY_WEIGHTS];
             score += pieceScore * (square.color === turn ? 1 : -1);
+            score += mulberry32(createSeed(chess.fen(), "")) * 5 - 2.5;
         }
     }
     return score;

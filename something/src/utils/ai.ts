@@ -13,7 +13,7 @@ export const AIDataList = [
     {
         id: "Evaluator-5",
         name: "Evaluator-5",
-        developer: ["k_hxnsxol"],
+        developer: ["Claude Sonnet 5.5"],
         version: "1.0",
         depth: 5,
         algorithm: "Negamax",
@@ -23,7 +23,7 @@ export const AIDataList = [
     {
         id: "EvaluatorX-5",
         name: "EvaluatorX-5",
-        developer: ["seanleeee13", "k_hxnsxol"],
+        developer: ["seanleeee13", "Claude Sonnet 5.5"],
         version: "2.0",
         depth: 5,
         algorithm: "Negamax",
